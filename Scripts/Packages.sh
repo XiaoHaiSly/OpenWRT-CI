@@ -47,7 +47,7 @@ UPDATE_PACKAGE() {
 UPDATE_PACKAGE "xiaohaisly" "XiaoHaiSly/luci-app-substore" "main" "" "luci-app-substore"
 UPDATE_PACKAGE "xiaohaisly" "XiaoHaiSly/luci-app-miaomiaowu" "main" "" "luci-app-miaomiaowu miaomiaowu"
 UPDATE_PACKAGE "xiaohaisly" "XiaoHaiSly/luci-app-homeproxy" "main" "" "luci-app-homeproxy hiddify-core"
-UPDATE_PACKAGE "xiaohaisly" "XiaoHaiMSH/luci-app-dockerman" "main" "" "luci-app-dockerman luci-lib-docker docker dockerd containerd runc tini docker-compose"
+UPDATE_PACKAGE "xiaohaisly" "XiaoHaiSly/luci-app-dockerman" "main" "" "luci-app-dockerman luci-lib-docker docker dockerd containerd runc tini docker-compose"
 
 # UPDATE_PACKAGE "包名" "项目地址" "项目分支" "pkg，可选，从大杂烩中单独提取包名插件"
 UPDATE_PACKAGE "argon" "jerrykuku/luci-theme-argon" "master"
