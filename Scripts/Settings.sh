@@ -17,6 +17,8 @@ if [ -f "$WIFI_UC" ]; then
 	sed -i "s/ssid='.*'/ssid='$WRT_SSID'/g" $WIFI_UC
 	#修改WIFI密码
 	sed -i "s/key='.*'/key='$WRT_WORD'/g" $WIFI_UC
+	#修改WIFI加密方式
+	sed -i "s/encryption='.*'/encryption='\${band_name == \"6g\" ? \"sae\" : \"psk2+ccmp\"}'/g" $WIFI_UC
 fi
 
 CFG_FILE="./package/base-files/files/bin/config_generate"

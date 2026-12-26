@@ -4,11 +4,13 @@ https://github.com/XiaoHaiSly/openwrt-packages.git
 
 # OpenWRT-CI
 
-源码：
+官方版：
+
+https://github.com/immortalwrt/immortalwrt.git
+
+高通版：
 
 https://github.com/LiBwrt/LibWrt.git
-
-https://github.com/VIKINGYFY/immortalwrt.git
 
 # 固件简要说明
 
