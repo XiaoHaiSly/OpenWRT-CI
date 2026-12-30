@@ -36,7 +36,7 @@ jobs:
       matrix:
         CONFIG: [IPQ60XX, IPQ807X]
         SOURCE: [XiaoHaiSly/immortalwrt]
-        BRANCH: [25.12-nss]
+        BRANCH: [master]
         include:
           #编译用户态插件（同架构通用）
           - CONFIG: IPQ60XX
